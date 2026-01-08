@@ -1,0 +1,88 @@
+.montserrat-ddTitle> {
+    font-family: "Montserrat", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 600;
+    font-style: normal;
+}
+
+body {
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #515647;
+    background-image: url(DD-logo-vented-wAlpha.png);
+    background-size: 75%;
+    background-position: center;
+    background-repeat: repeat-y;
+    /* Repeats vertically */
+    /* Optional: To ensure it doesn't repeat horizontally */
+    background-repeat: no-repeat;
+}
+
+.page-container {
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: center;
+    width: 80%;
+    background-color: rgba(255, 255, 255, 0.03);
+    margin-top: 1%;
+    /* transform: translateY(-50%); */
+    padding: 2vh 2vw;
+    /* Optional: adds a semi-transparent overlay for better text visibility */
+}
+
+
+h1 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-style: italic;
+    color: rgba(31, 31, 26, 0.733);
+    font-size: 2rem;
+
+}
+
+h2 {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    font-size: 1.5rem;
+
+    /* transform: translateX(-33.333%); */
+    color: rgba(31, 31, 26, 0.733);
+}
+
+
+h2-center {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    align-self: center;
+    font-size: 1.5rem;
+
+    /* transform: translateX(-33.333%); */
+    color: rgba(31, 31, 26, 0.733);
+}
+
+
+
+p {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 1.2rem;
+    /* color: #554e3c; */
+}
+
+.spacer {
+    padding: 2vh 2vw;
+
+}
+
+
+.imageDefault {
+    transform: scale(.75);
+    margin-left: 20%;
+    z-index: 10;
+}
